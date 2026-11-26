@@ -110,13 +110,13 @@ if (formulario) {
   });
 }
 
-// 5. Funcionalidad nueva: modo claro/oscuro con localStorage
+// 5. Funcionalidad nueva: modo claro/oscuro con localStorage investigada
 const botonTema = document.querySelector("#boton-tema");
 const iconoTema = document.querySelector(".icono-tema");
 const temaGuardado = localStorage.getItem("temaSonrisaSana");
 
 if (temaGuardado === "oscuro") document.body.classList.add("tema-oscuro");
-if (iconoTema) iconoTema.textContent = document.body.classList.contains("tema-oscuro") ? "☀️" : "🌙";
+if (iconoTema) iconoTema.textContent = document.body.classList.contains("tema-oscuro") ? "☀️" : "🌙"; //iconcos
 
 if (botonTema) {
   botonTema.addEventListener("click", () => {
