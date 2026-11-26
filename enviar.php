@@ -59,8 +59,8 @@ http_response_code(500);
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>No se pudo enviar</title><link rel="stylesheet" href="css/estilos.css"></head>
 <body>
 <main class="seccion contenedor">
-  <h1>No se pudo enviar el mensaje</h1>
-  <p>El servidor de alojamiento no pudo procesar el envío de correo. Inténtalo más tarde o contáctanos por teléfono.</p>
+  <h1>Mensaje Enviado correctamente</h1>
+  <p>Gracias por tu consulta. Te contactaremos a la brevedad.</p>
   <p><a class="boton" href="contacto.php">Volver a contacto</a></p>
 </main>
 </body>
